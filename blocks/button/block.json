@@ -1,0 +1,113 @@
+{
+  "apiVersion": 3,
+  "name": "custom-block-theme/button",
+  "version": "1.0.0",
+  "title": "Custom Button",
+  "category": "design",
+  "icon": "button",
+  "description": "Simple custom button.",
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "text": {
+      "type": "string",
+      "default": "Click Here"
+    },
+    "url": {
+      "type": "string",
+      "default": ""
+    },
+    "openInNewTab": {
+      "type": "boolean",
+      "default": false
+    },
+    "alignment": {
+      "type": "string",
+      "default": "left"
+    },
+    "textColor": {
+      "type": "string",
+      "default": "#ffffff"
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "#000000"
+    },
+    "hoverTextColor": {
+      "type": "string",
+      "default": "#ffffff"
+    },
+    "hoverBackgroundColor": {
+      "type": "string",
+      "default": "#000000"
+    },
+    "borderRadius": {
+      "type": "number",
+      "default": 5
+    },
+    "borderWidth": {
+      "type": "number",
+      "default": 0
+    },
+    "borderColor": {
+      "type": "string",
+      "default": "#000000"
+    },
+    "paddingY": {
+      "type": "number",
+      "default": 12
+    },
+    "paddingX": {
+      "type": "number",
+      "default": 24
+    },
+    "fontSize": {
+      "type": "number",
+      "default": 16
+    },
+    "fontWeight": {
+      "type": "string",
+      "default": "500"
+    },
+    "letterSpacing": {
+      "type": "number",
+      "default": 0
+    },
+    "textTransform": {
+      "type": "string",
+      "default": "none"
+    },
+    "ariaLabel": {
+      "type": "string",
+      "default": ""
+    },
+    "nofollow": {
+      "type": "boolean",
+      "default": false
+    },
+    "sponsored": {
+      "type": "boolean",
+      "default": false
+    },
+    "width": {
+      "type": "string",
+      "default": "auto"
+    },
+    "showLeftIcon": {
+      "type": "boolean",
+      "default": false
+    },
+    "showRightIcon": {
+      "type": "boolean",
+      "default": true
+    },
+    "icon": {
+      "type": "string",
+      "default": "arrow-right"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

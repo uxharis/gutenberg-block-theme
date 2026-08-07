@@ -1,0 +1,12 @@
+.cta {    
+    display: inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    text-decoration: none;
+    transition: all .3s ease;
+}
+.cta:hover {
+    background: var(--btn-hover-bg) !important;
+    color: var(--btn-hover-color) !important;
+}

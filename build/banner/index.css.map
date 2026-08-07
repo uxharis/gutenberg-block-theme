@@ -1,0 +1,1 @@
+{"version":3,"file":"banner/index.css","mappings":";;;AAAA;IACI,uBAAuB;AAC3B,C","sources":["webpack://custom-block-theme/./blocks/banner/editor.css"],"sourcesContent":[".custom-banner {\r\n    border: 1px dashed #999;\r\n}"],"names":[],"sourceRoot":""}

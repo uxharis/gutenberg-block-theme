@@ -1,0 +1,57 @@
+{
+  "apiVersion": 3,
+  "name": "custom-block-theme/banner",
+  "version": "1.0.0",
+  "title": "Custom Banner",
+  "category": "design",
+  "icon": "cover-image",
+  "description": "A custom banner block.",
+  "attributes": {
+    "backgroundImageId": {
+      "type": "number"
+    },
+    "backgroundImageUrl": {
+      "type": "string"
+    },
+    "overlayColor": {
+      "type": "string",
+      "default": "#000000"
+    },
+    "overlayOpacity": {
+      "type": "number",
+      "default": 40
+    },
+    "paddingTopDesktop": {
+      "type": "number",
+      "default": 120
+    },
+    "paddingBottomDesktop": {
+      "type": "number",
+      "default": 120
+    },
+
+    "paddingTopTablet": {
+      "type": "number",
+      "default": 80
+    },
+    "paddingBottomTablet": {
+      "type": "number",
+      "default": 80
+    },
+
+    "paddingTopMobile": {
+      "type": "number",
+      "default": 60
+    },
+    "paddingBottomMobile": {
+      "type": "number",
+      "default": 60
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

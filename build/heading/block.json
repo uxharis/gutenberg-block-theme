@@ -1,0 +1,32 @@
+{
+  "apiVersion": 3,
+  "name": "custom-block-theme/heading",
+  "version": "1.0.0",
+  "title": "Custom Heading",
+  "category": "text",
+  "icon": "heading",
+  "description": "Custom heading with predefined sizes.",
+  "attributes": {
+    "content": {
+      "type": "string"
+    },
+    "size": {
+      "type": "string",
+      "default": "medium"
+    },
+    "textColor": {
+      "type": "string",
+      "default": "#111111"
+    },
+    "textAlign": {
+      "type": "string",
+      "default": "left"
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}
