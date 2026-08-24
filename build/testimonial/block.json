@@ -1,0 +1,66 @@
+{
+  "apiVersion": 3,
+  "name": "custom-block-theme/testimonial",
+  "title": "Testimonial",
+  "category": "design",
+  "icon": "format-quote",
+  "description": "Testimonial slider block",
+  "textdomain": "custom-block-theme",
+  "editorScript": "file:./index.js",
+  "viewScript": "file:./frontend.js",
+  "style": "file:./index.css",
+  "editorStyle": "file:./index.css",
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "autoplay": {
+      "type": "boolean",
+      "default": false
+    },
+    "autoplayDelay": {
+      "type": "number",
+      "default": 5000
+    },
+    "loop": {
+      "type": "boolean",
+      "default": true
+    },
+    "slidesDesktop": {
+      "type": "number",
+      "default": 1
+    },
+    "slidesTablet": {
+      "type": "number",
+      "default": 1
+    },
+    "slidesMobile": {
+      "type": "number",
+      "default": 1
+    },
+    "showNavigation": {
+      "type": "boolean",
+      "default": true
+    },
+    "showPagination": {
+      "type": "boolean",
+      "default": true
+    },
+    "contentAlignment": {
+      "type": "string",
+      "default": "center"
+    },
+    "equalHeight": {
+      "type": "boolean",
+      "default": false
+    },
+    "slideSpacing": {
+      "type": "number",
+      "default": 30
+    },
+    "transitionEffect": {
+      "type": "string",
+      "default": "slide"
+    }
+  }
+}

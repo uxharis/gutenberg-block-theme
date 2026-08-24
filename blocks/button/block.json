@@ -105,6 +105,10 @@
     "icon": {
       "type": "string",
       "default": "arrow-right"
+    },
+    "iconSize": {
+      "type": "number",
+      "default": 18
     }
   },
   "editorScript": "file:./index.js",

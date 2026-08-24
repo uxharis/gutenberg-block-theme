@@ -1,0 +1,12 @@
+.testimonial-slider {
+    width: 100%;
+}
+
+.testimonial-slide {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.testimonial-slide .block-editor-block-list__layout {
+    width: 100%;
+}

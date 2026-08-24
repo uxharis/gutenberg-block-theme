@@ -1,4 +1,4 @@
-import { RichText } from "@wordpress/block-editor";
+import { RichText, useBlockProps } from "@wordpress/block-editor";
 import Icon from "./components/Icon";
 export default function save({ attributes }) {
   const {
@@ -26,6 +26,7 @@ export default function save({ attributes }) {
     showLeftIcon,
     showRightIcon,
     icon,
+    iconSize,
   } = attributes;
 
   const rel = [
@@ -36,9 +37,14 @@ export default function save({ attributes }) {
     .filter(Boolean)
     .join(" ");
 
+  const blockProps = useBlockProps.save({
+    style: {
+      textAlign: alignment,
+    },
+  });
   return (
     <>
-      <div style={{ textAlign: alignment }}>
+      <div {...blockProps}>
         <a
           href={url}
           className="cta"
@@ -63,9 +69,9 @@ export default function save({ attributes }) {
             "--btn-hover-color": hoverTextColor,
           }}
         >
-          {showLeftIcon && <Icon type={icon} />}
+          {showLeftIcon && <Icon type={icon} size={iconSize} />}
           <RichText.Content tagName="span" value={text} />
-          {showRightIcon && <Icon type={icon} />}
+          {showRightIcon && <Icon type={icon} size={iconSize} />}
         </a>
       </div>
     </>

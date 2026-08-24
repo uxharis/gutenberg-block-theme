@@ -1,0 +1,15 @@
+.testimonial-swiper {
+    width: 100%;
+}
+
+.testimonial-slide {
+    box-sizing: border-box;
+}
+
+.testimonial-swiper .swiper-wrapper {
+    align-items: stretch;
+}
+
+.testimonial-slide.is-equal-height {
+    height: auto;
+}

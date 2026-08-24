@@ -1,0 +1,73 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.8/theme.json",
+  "version": 2,
+
+  "settings": {
+    "appearanceTools": true,
+
+    "layout": {
+      "contentSize": "800px",
+      "wideSize": "1200px"
+    },
+
+    "color": {
+      "palette": [
+        {
+          "slug": "primary",
+          "color": "#1d4ed8",
+          "name": "Primary"
+        },
+        {
+          "slug": "secondary",
+          "color": "#111827",
+          "name": "Secondary"
+        },
+        {
+          "slug": "light",
+          "color": "#f3f4f6",
+          "name": "Light"
+        }
+      ]
+    }
+  },
+
+  "styles": {
+    "color": {
+      "text": "#111827",
+      "background": "#ffffff"
+    },
+
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "Arial, sans-serif",
+          "slug": "arial",
+          "name": "Arial"
+        },
+        {
+          "fontFamily": "Georgia, serif",
+          "slug": "georgia",
+          "name": "Georgia"
+        }
+      ]
+    },
+
+    "spacing": {
+      "blockGap": "24px"
+    },
+
+    "blocks": {
+      "core/heading": {
+        "color": {
+          "text": "#1d4ed8"
+        }
+      },
+
+      "core/paragraph": {
+        "typography": {
+          "fontSize": "18px"
+        }
+      }
+    }
+  }
+}

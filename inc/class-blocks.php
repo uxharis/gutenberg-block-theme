@@ -10,6 +10,10 @@ class Custom_Block_Theme_Blocks {
         'banner',
         'heading',
         'button',
+        'header',
+        'footer',
+        'testimonial',
+        'testimonial-slide',
     );
 
     public function __construct() {

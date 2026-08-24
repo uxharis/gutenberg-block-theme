@@ -3,6 +3,7 @@ import {
   InspectorControls,
   BlockControls,
   AlignmentToolbar,
+  useBlockProps,
 } from "@wordpress/block-editor";
 
 import {
@@ -44,6 +45,7 @@ export default function Edit({ attributes, setAttributes }) {
     showLeftIcon,
     showRightIcon,
     icon,
+    iconSize,
   } = attributes;
 
   const rel = [
@@ -53,6 +55,12 @@ export default function Edit({ attributes, setAttributes }) {
   ]
     .filter(Boolean)
     .join(" ");
+
+  const blockProps = useBlockProps({
+    style: {
+      textAlign: alignment,
+    },
+  });
 
   return (
     <>
@@ -208,6 +216,17 @@ export default function Edit({ attributes, setAttributes }) {
               })
             }
           />
+          <RangeControl
+            label="Icon Size"
+            value={iconSize}
+            onChange={(value) =>
+              setAttributes({
+                iconSize: value,
+              })
+            }
+            min={12}
+            max={40}
+          />
         </PanelBody>
         <PanelBody title="Border" initialOpen={false}>
           <RangeControl
@@ -313,9 +332,10 @@ export default function Edit({ attributes, setAttributes }) {
           />
         </PanelBody>
       </InspectorControls>
-      <div style={{ textAlign: alignment }}>
+      <div {...blockProps}>
         <a
           href={url}
+          onClick={(event) => event.preventDefault()}
           className="cta"
           target={openInNewTab ? "_blank" : undefined}
           rel={rel || undefined}
@@ -338,14 +358,14 @@ export default function Edit({ attributes, setAttributes }) {
             "--btn-hover-color": hoverTextColor,
           }}
         >
-          {showLeftIcon && <Icon type={icon} />}
+          {showLeftIcon && <Icon type={icon} size={iconSize} />}
           <RichText
             tagName="span"
             value={text}
             onChange={(value) => setAttributes({ text: value })}
             placeholder="Button Text..."
           />
-          {showRightIcon && <Icon type={icon} />}
+          {showRightIcon && <Icon type={icon} size={iconSize} />}
         </a>
       </div>
     </>

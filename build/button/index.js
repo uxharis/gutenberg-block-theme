@@ -16,14 +16,15 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__);
 
 function Icon({
-  type
+  type,
+  size = 18
 }) {
   switch (type) {
     case "plus":
       return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("svg", {
         xmlns: "http://www.w3.org/2000/svg",
-        width: "18",
-        height: "18",
+        width: size,
+        height: size,
         viewBox: "0 0 24 24",
         fill: "none",
         stroke: "currentColor",
@@ -39,8 +40,8 @@ function Icon({
     case "download":
       return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("svg", {
         xmlns: "http://www.w3.org/2000/svg",
-        width: "18",
-        height: "18",
+        width: size,
+        height: size,
         viewBox: "0 0 24 24",
         fill: "none",
         stroke: "currentColor",
@@ -58,8 +59,8 @@ function Icon({
     case "external-link":
       return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("svg", {
         xmlns: "http://www.w3.org/2000/svg",
-        width: "18",
-        height: "18",
+        width: size,
+        height: size,
         viewBox: "0 0 24 24",
         fill: "none",
         stroke: "currentColor",
@@ -77,8 +78,8 @@ function Icon({
     case "chevron-right":
       return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("svg", {
         xmlns: "http://www.w3.org/2000/svg",
-        width: "18",
-        height: "18",
+        width: size,
+        height: size,
         viewBox: "0 0 24 24",
         fill: "none",
         stroke: "currentColor",
@@ -92,8 +93,8 @@ function Icon({
     case "arrow-up-right":
       return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("svg", {
         xmlns: "http://www.w3.org/2000/svg",
-        width: "18",
-        height: "18",
+        width: size,
+        height: size,
         viewBox: "0 0 24 24",
         fill: "none",
         stroke: "currentColor",
@@ -109,8 +110,8 @@ function Icon({
     default:
       return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("svg", {
         xmlns: "http://www.w3.org/2000/svg",
-        width: "18",
-        height: "18",
+        width: size,
+        height: size,
         viewBox: "0 0 24 24",
         fill: "none",
         stroke: "currentColor",
@@ -178,9 +179,15 @@ function Edit({
     width,
     showLeftIcon,
     showRightIcon,
-    icon
+    icon,
+    iconSize
   } = attributes;
   const rel = [openInNewTab ? "noopener noreferrer" : "", nofollow ? "nofollow" : "", sponsored ? "sponsored" : ""].filter(Boolean).join(" ");
+  const blockProps = (0,_wordpress_block_editor__WEBPACK_IMPORTED_MODULE_0__.useBlockProps)({
+    style: {
+      textAlign: alignment
+    }
+  });
   return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.Fragment, {
     children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)(_wordpress_block_editor__WEBPACK_IMPORTED_MODULE_0__.BlockControls, {
       children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)(_wordpress_block_editor__WEBPACK_IMPORTED_MODULE_0__.AlignmentToolbar, {
@@ -300,6 +307,14 @@ function Edit({
           onChange: value => setAttributes({
             icon: value
           })
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)(_wordpress_components__WEBPACK_IMPORTED_MODULE_1__.RangeControl, {
+          label: "Icon Size",
+          value: iconSize,
+          onChange: value => setAttributes({
+            iconSize: value
+          }),
+          min: 12,
+          max: 40
         })]
       }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)(_wordpress_components__WEBPACK_IMPORTED_MODULE_1__.PanelBody, {
         title: "Border",
@@ -411,11 +426,10 @@ function Edit({
         })]
       })]
     }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)("div", {
-      style: {
-        textAlign: alignment
-      },
+      ...blockProps,
       children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsxs)("a", {
         href: url,
+        onClick: event => event.preventDefault(),
         className: "cta",
         target: openInNewTab ? "_blank" : undefined,
         rel: rel || undefined,
@@ -438,7 +452,8 @@ function Edit({
           "--btn-hover-color": hoverTextColor
         },
         children: [showLeftIcon && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)(_components_Icon__WEBPACK_IMPORTED_MODULE_2__["default"], {
-          type: icon
+          type: icon,
+          size: iconSize
         }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)(_wordpress_block_editor__WEBPACK_IMPORTED_MODULE_0__.RichText, {
           tagName: "span",
           value: text,
@@ -447,7 +462,8 @@ function Edit({
           }),
           placeholder: "Button Text..."
         }), showRightIcon && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)(_components_Icon__WEBPACK_IMPORTED_MODULE_2__["default"], {
-          type: icon
+          type: icon,
+          size: iconSize
         })]
       })
     })]
@@ -526,14 +542,18 @@ function save({
     width,
     showLeftIcon,
     showRightIcon,
-    icon
+    icon,
+    iconSize
   } = attributes;
   const rel = [openInNewTab ? "noopener noreferrer" : "", nofollow ? "nofollow" : "", sponsored ? "sponsored" : ""].filter(Boolean).join(" ");
+  const blockProps = _wordpress_block_editor__WEBPACK_IMPORTED_MODULE_0__.useBlockProps.save({
+    style: {
+      textAlign: alignment
+    }
+  });
   return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.Fragment, {
     children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
-      style: {
-        textAlign: alignment
-      },
+      ...blockProps,
       children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("a", {
         href: url,
         className: "cta",
@@ -558,12 +578,14 @@ function save({
           "--btn-hover-color": hoverTextColor
         },
         children: [showLeftIcon && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)(_components_Icon__WEBPACK_IMPORTED_MODULE_1__["default"], {
-          type: icon
+          type: icon,
+          size: iconSize
         }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)(_wordpress_block_editor__WEBPACK_IMPORTED_MODULE_0__.RichText.Content, {
           tagName: "span",
           value: text
         }), showRightIcon && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)(_components_Icon__WEBPACK_IMPORTED_MODULE_1__["default"], {
-          type: icon
+          type: icon,
+          size: iconSize
         })]
       })
     })

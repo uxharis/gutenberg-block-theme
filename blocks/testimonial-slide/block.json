@@ -1,0 +1,16 @@
+{
+  "apiVersion": 3,
+  "name": "custom-block-theme/testimonial-slide",
+  "title": "Testimonial Slide",
+  "category": "design",
+  "icon": "admin-comments",
+  "description": "Single testimonial slide",
+  "textdomain": "custom-block-theme",
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.css",
+  "editorStyle": "file:./index.css",
+  "supports": {
+    "html": false
+  },
+  "parent": ["custom-block-theme/testimonial"]
+}

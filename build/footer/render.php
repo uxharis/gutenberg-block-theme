@@ -1,0 +1,1 @@
+<p class="footerInfo">From footer block: <?php bloginfo('name'); ?></p>

@@ -1,0 +1,6 @@
+.testimonial-slide {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+    border: 1px dashed #ccc;
+}

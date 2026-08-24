@@ -1,0 +1,17 @@
+.custom-footer-placeholder {
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background: #f1f1f1;
+    border: 2px dashed #999;
+
+    font-size: 18px;
+    font-weight: 600;
+    color: #555;
+
+    box-sizing: border-box;
+}

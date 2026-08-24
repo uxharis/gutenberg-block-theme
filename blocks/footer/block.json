@@ -1,0 +1,16 @@
+{
+  "apiVersion": 3,
+  "name": "custom-block-theme/footer",
+  "version": "1.0.0",
+  "title": "Footer",
+  "category": "theme",
+  "icon": "menu",
+  "description": "Custom site footer.",
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php"
+}
