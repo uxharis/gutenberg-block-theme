@@ -29,6 +29,7 @@
       "type": "number",
       "default": 120
     },
+
     "paddingTopTablet": {
       "type": "number",
       "default": 80
@@ -37,6 +38,7 @@
       "type": "number",
       "default": 80
     },
+
     "paddingTopMobile": {
       "type": "number",
       "default": 60

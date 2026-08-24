@@ -1,1 +1,0 @@
-{"version":3,"file":"footer/style-index.css","mappings":";;;AAAA;IACI,kBAAkB;IAClB,aAAa;AACjB,C","sources":["webpack://custom-block-theme/./blocks/footer/style.css"],"sourcesContent":[".footerInfo {\r\n    text-align: center;\r\n    padding: 20px;\r\n}"],"names":[],"sourceRoot":""}

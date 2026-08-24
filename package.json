@@ -6,7 +6,7 @@
   "scripts": {
     "start": "wp-scripts start --webpack-src-dir=blocks",
     "build": "wp-scripts build --webpack-src-dir=blocks && npm run copy-blocks",
-    "copy-blocks": "copy blocks\\banner\\block.json build\\banner\\block.json && copy blocks\\heading\\block.json build\\heading\\block.json && copy blocks\\button\\block.json build\\button\\block.json && copy blocks\\header\\block.json build\\header\\block.json && copy blocks\\footer\\block.json build\\footer\\block.json && copy blocks\\testimonial\\block.json build\\testimonial\\block.json && copy blocks\\testimonial-slide\\block.json build\\testimonial-slide\\block.json"
+    "copy-blocks": "node copy-blocks.js"
   },
   "keywords": [],
   "author": "",

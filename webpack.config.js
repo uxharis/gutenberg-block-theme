@@ -1,35 +1,30 @@
 const defaultConfig = require("@wordpress/scripts/config/webpack.config");
 const path = require("path");
+const fs = require("fs");
+
+const blocksPath = path.resolve(process.cwd(), "blocks");
+
+const entries = {};
+
+fs.readdirSync(blocksPath).forEach((block) => {
+  const blockPath = path.join(blocksPath, block);
+  const indexFile = path.join(blockPath, "index.js");
+
+  if (fs.statSync(blockPath).isDirectory() && fs.existsSync(indexFile)) {
+    entries[`${block}/index`] = indexFile;
+
+    const frontendFile = path.join(blockPath, "frontend.js");
+
+    if (fs.existsSync(frontendFile)) {
+      entries[`${block}/frontend`] = frontendFile;
+    }
+  }
+});
 
 module.exports = {
   ...defaultConfig,
 
-  entry: {
-    "banner/index": path.resolve(process.cwd(), "blocks/banner/index.js"),
-
-    "heading/index": path.resolve(process.cwd(), "blocks/heading/index.js"),
-
-    "button/index": path.resolve(process.cwd(), "blocks/button/index.js"),
-
-    "header/index": path.resolve(process.cwd(), "blocks/header/index.js"),
-
-    "footer/index": path.resolve(process.cwd(), "blocks/footer/index.js"),
-
-    "testimonial/index": path.resolve(
-      process.cwd(),
-      "blocks/testimonial/index.js",
-    ),
-
-    "testimonial/frontend": path.resolve(
-      process.cwd(),
-      "blocks/testimonial/frontend.js",
-    ),
-
-    "testimonial-slide/index": path.resolve(
-      process.cwd(),
-      "blocks/testimonial-slide/index.js",
-    ),
-  },
+  entry: entries,
 
   output: {
     ...defaultConfig.output,

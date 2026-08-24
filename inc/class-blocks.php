@@ -6,29 +6,21 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 class Custom_Block_Theme_Blocks {
 
-    private $blocks = array(
-        'banner',
-        'heading',
-        'button',
-        'header',
-        'footer',
-        'testimonial',
-        'testimonial-slide',
-    );
-
     public function __construct() {
         add_action( 'init', array( $this, 'register_blocks' ) );
     }
 
     public function register_blocks() {
 
-        foreach ( $this->blocks as $block ) {
+        $build_path = get_template_directory() . '/build';
 
-            $block_path = get_template_directory() . '/build/' . $block;
+        $block_json_files = glob( $build_path . '/*/block.json' );
 
-            if ( file_exists( $block_path . '/block.json' ) ) {
-                register_block_type( $block_path );
-            }
+        foreach ( $block_json_files as $block_json ) {
+
+            $block_path = dirname( $block_json );
+
+            register_block_type( $block_path );
 
         }
 
