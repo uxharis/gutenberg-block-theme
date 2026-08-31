@@ -1,0 +1,43 @@
+/*!***************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./blocks/faq/editor.css ***!
+  \***************************************************************************************************************************************************************************/
+.ux-faq {  
+  background-color: rgb(209, 207, 207) !important;
+  padding: 20px;
+}
+
+.ux-faq .ux-faq-item {
+  box-sizing: border-box;
+
+  background-color: var(--ux-faq-bg);
+  color: var(--ux-faq-text);
+
+  padding: var(--ux-faq-padding);
+
+  border-width: var(--ux-faq-border-width);
+  border-style: solid;
+  border-color: var(--ux-faq-border-color);
+  border-radius: var(--ux-faq-border-radius);
+  margin-bottom: 15px;
+}
+
+.ux-faq .custom-heading {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0;
+  color: var(--ux-faq-text) !important;
+}
+.wp-block.ux-faq .custom-heading::after {
+  display: none;
+}
+.ux-faq .ux-faq-item .faq-answers {
+  margin: 10 0 0;
+  color: var(--ux-faq-text) !important;
+}
+
+
+
+
+/*# sourceMappingURL=index.css.map*/

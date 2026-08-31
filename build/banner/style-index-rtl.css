@@ -1,1 +1,62 @@
-.custom-banner{align-items:center;background-color:#222;background-position:50%;background-size:cover;display:flex;justify-content:center;padding:60px 10px;position:relative;text-align:center}.custom-banner__content{width:100%}.custom-banner__overlay{inset:0;position:absolute;z-index:1}.custom-banner__content{position:relative;z-index:2}.custom-banner{padding-bottom:var(--padding-bottom-desktop);padding-top:var(--padding-top-desktop)}@media(max-width:991px){.custom-banner{padding-bottom:var(--padding-bottom-tablet);padding-top:var(--padding-top-tablet)}}@media(max-width:767px){.custom-banner{padding-bottom:var(--padding-bottom-mobile);padding-top:var(--padding-top-mobile)}}
+/*!*****************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./blocks/banner/style.css ***!
+  \*****************************************************************************************************************************************************************************/
+.custom-banner {
+    position: relative;    
+    padding: 60px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #222;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
+
+.custom-banner__content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+}
+
+.custom-banner__overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+.custom-banner__content {
+    position: relative;
+    z-index: 2;
+}
+
+
+
+.custom-banner{
+
+    padding-top:var(--padding-top-desktop);
+    padding-bottom:var(--padding-bottom-desktop);
+
+}
+
+@media(max-width:991px){
+
+    .custom-banner{
+
+        padding-top:var(--padding-top-tablet);
+        padding-bottom:var(--padding-bottom-tablet);
+
+    }
+
+}
+
+@media(max-width:767px){
+
+    .custom-banner{
+
+        padding-top:var(--padding-top-mobile);
+        padding-bottom:var(--padding-bottom-mobile);
+
+    }
+
+}

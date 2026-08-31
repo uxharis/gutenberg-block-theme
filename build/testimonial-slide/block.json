@@ -12,5 +12,7 @@
   "supports": {
     "html": false
   },
-  "parent": ["custom-block-theme/testimonial"]
+  "parent": [
+    "custom-block-theme/testimonial"
+  ]
 }

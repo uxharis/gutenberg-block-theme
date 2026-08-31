@@ -1,0 +1,16 @@
+{
+  "apiVersion": 3,
+  "name": "custom-block-theme/faq-item",
+  "title": "FAQ Item",
+  "category": "design",
+  "icon": "edit",
+  "description": "FAQ Item block",
+  "textdomain": "custom-block-theme",
+  "editorScript": "file:./index.js",
+  "style": "file:./index.css",
+  "editorStyle": "file:./index.css",
+  "parent": ["custom-block-theme/faq"],
+  "supports": {
+    "html": false
+  }
+}

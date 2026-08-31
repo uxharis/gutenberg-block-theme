@@ -1,1 +1,14 @@
-.custom-heading--large{font-size:48px}.custom-heading--medium{font-size:36px}.custom-heading--small{font-size:26px}
+/*!******************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./blocks/heading/style.css ***!
+  \******************************************************************************************************************************************************************************/
+.custom-heading--large {
+    font-size: 48px;
+}
+
+.custom-heading--medium {
+    font-size: 36px;
+}
+
+.custom-heading--small {
+    font-size: 26px;
+}

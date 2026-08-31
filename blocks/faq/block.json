@@ -1,0 +1,53 @@
+{
+  "apiVersion": 3,
+  "name": "custom-block-theme/faq",
+  "title": "FAQ's",
+  "category": "design",
+  "icon": "list-view",
+  "description": "FAQ block",
+  "textdomain": "custom-block-theme",
+  "editorScript": "file:./index.js",
+  "viewScript": "file:./frontend.js",
+  "style": "file:./style-index.css",
+  "editorStyle": "file:./index.css",
+  "providesContext": {
+    "custom-block-theme/faqTextColor": "textColor"
+  },
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "allowMultiple": {
+      "type": "boolean",
+      "default": true
+    },
+    "iconStyle": {
+      "type": "string",
+      "default": "plus"
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "#fff"
+    },
+    "textColor": {
+      "type": "string",
+      "default": "#000"
+    },
+    "padding": {
+      "type": "number",
+      "default": 20
+    },
+    "borderWidth": {
+      "type": "number",
+      "default": 1
+    },
+    "borderRadius": {
+      "type": "number",
+      "default": 15
+    },
+    "borderColor": {
+      "type": "string",
+      "default": "#000"
+    }
+  }
+}

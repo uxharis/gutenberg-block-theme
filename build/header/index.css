@@ -1,1 +1,22 @@
-.custom-header-placeholder{align-items:center;background:#f1f1f1;border:2px dashed #999;box-sizing:border-box;color:#555;display:flex;font-size:18px;font-weight:600;justify-content:center;min-height:80px;padding:20px}
+/*!******************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./blocks/header/editor.css ***!
+  \******************************************************************************************************************************************************************************/
+.custom-header-placeholder {
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background: #f1f1f1;
+    border: 2px dashed #999;
+
+    font-size: 18px;
+    font-weight: 600;
+    color: #555;
+
+    box-sizing: border-box;
+}
+
+/*# sourceMappingURL=index.css.map*/

@@ -8,8 +8,14 @@ import {
 
 import { PanelBody, SelectControl } from "@wordpress/components";
 
-export default function Edit({ attributes, setAttributes }) {
+export default function Edit({ attributes, setAttributes, context }) {
   const { content, size, textColor, textAlign } = attributes;
+
+  const faqTextColor = context?.["custom-block-theme/faqTextColor"];
+
+  const isInsideFaq = faqTextColor !== undefined;
+
+  const activeTextColor = isInsideFaq ? faqTextColor || textColor : textColor;
 
   const tagName = {
     large: "h1",
@@ -29,43 +35,51 @@ export default function Edit({ attributes, setAttributes }) {
           }
         />
       </BlockControls>
-      <InspectorControls>
-        <PanelBody title="Heading Settings" initialOpen={true}>
-          <SelectControl
-            label="Heading Size"
-            value={size}
-            options={[
-              {
-                label: "Large",
-                value: "large",
-              },
-              {
-                label: "Medium",
-                value: "medium",
-              },
-              {
-                label: "Small",
-                value: "small",
-              },
-            ]}
-            onChange={(value) => setAttributes({ size: value })}
-          />
 
-          <p>Text Color</p>
+      {!isInsideFaq && (
+        <InspectorControls>
+          <PanelBody title="Heading Settings" initialOpen={true}>
+            <>
+              <SelectControl
+                label="Heading Size"
+                value={size}
+                options={[
+                  {
+                    label: "Large",
+                    value: "large",
+                  },
+                  {
+                    label: "Medium",
+                    value: "medium",
+                  },
+                  {
+                    label: "Small",
+                    value: "small",
+                  },
+                ]}
+                onChange={(value) => setAttributes({ size: value })}
+              />
 
-          <ColorPalette
-            value={textColor}
-            onChange={(value) =>
-              setAttributes({
-                textColor: value,
-              })
-            }
-          />
-        </PanelBody>
-      </InspectorControls>
+              <p>Text Color</p>
+
+              <ColorPalette
+                value={textColor}
+                onChange={(value) =>
+                  setAttributes({
+                    textColor: value || "",
+                  })
+                }
+              />
+            </>
+          </PanelBody>
+        </InspectorControls>
+      )}
 
       <RichText
-        style={{ color: textColor, textAlign: textAlign }}
+        style={{
+          color: activeTextColor,
+          textAlign: textAlign,
+        }}
         tagName={tagName}
         className={`custom-heading custom-heading--${size}`}
         value={content}

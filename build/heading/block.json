@@ -23,6 +23,9 @@
       "default": "left"
     }
   },
+  "usesContext": [
+    "custom-block-theme/faqTextColor"
+  ],
   "supports": {
     "html": false
   },

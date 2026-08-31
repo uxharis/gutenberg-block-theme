@@ -1,0 +1,21 @@
+{
+  "apiVersion": 3,
+  "name": "custom-block-theme/faq-answer",
+  "version": "1.0.0",
+  "title": "FAQ Answer",
+  "category": "text",
+  "icon": "editor-paragraph",
+  "description": "Answer content for FAQ items.",
+  "textdomain": "custom-block-theme",
+  "parent": ["custom-block-theme/faq-item"],
+  "attributes": {
+    "content": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js"
+}
