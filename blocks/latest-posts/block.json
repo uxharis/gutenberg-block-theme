@@ -1,0 +1,49 @@
+{
+  "apiVersion": 3,
+  "name": "custom-block-theme/latest-posts",
+  "title": "Custom: Latest Posts",
+  "category": "widgets",
+  "icon": "admin-post",
+  "description": "Display latest posts dynamically.",
+  "attributes": {
+    "postsPerPage": {
+      "type": "number",
+      "default": 5
+    },
+    "category": {
+      "type": "number",
+      "default": 0
+    },
+    "postType": {
+      "type": "string",
+      "default": "post"
+    },
+    "orderby": {
+      "type": "string",
+      "default": "date"
+    },
+    "order": {
+      "type": "string",
+      "default": "desc"
+    },
+    "taxonomy": {
+      "type": "string",
+      "default": ""
+    },
+    "blockId": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "editorScript": "file:./index.js",
+  "viewScript": "file:./frontend.js",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "supports": {
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "anchor": true
+  }
+}

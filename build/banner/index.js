@@ -52,6 +52,18 @@ function Edit({
   const bannerStyle = backgroundImageUrl ? {
     backgroundImage: `url(${backgroundImageUrl})`
   } : {};
+  const blockProps = (0,_wordpress_block_editor__WEBPACK_IMPORTED_MODULE_0__.useBlockProps)({
+    className: "custom-banner",
+    style: {
+      ...bannerStyle,
+      "--padding-top-desktop": paddingTopDesktop + "px",
+      "--padding-bottom-desktop": paddingBottomDesktop + "px",
+      "--padding-top-tablet": paddingTopTablet + "px",
+      "--padding-bottom-tablet": paddingBottomTablet + "px",
+      "--padding-top-mobile": paddingTopMobile + "px",
+      "--padding-bottom-mobile": paddingBottomMobile + "px"
+    }
+  });
   return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.Fragment, {
     children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)(_wordpress_block_editor__WEBPACK_IMPORTED_MODULE_0__.InspectorControls, {
       children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)(_wordpress_components__WEBPACK_IMPORTED_MODULE_1__.PanelBody, {
@@ -160,16 +172,7 @@ function Edit({
         })]
       })]
     }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
-      className: "custom-banner",
-      style: {
-        ...bannerStyle,
-        "--padding-top-desktop": paddingTopDesktop + "px",
-        "--padding-bottom-desktop": paddingBottomDesktop + "px",
-        "--padding-top-tablet": paddingTopTablet + "px",
-        "--padding-bottom-tablet": paddingBottomTablet + "px",
-        "--padding-top-mobile": paddingTopMobile + "px",
-        "--padding-bottom-mobile": paddingBottomMobile + "px"
-      },
+      ...blockProps,
       children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
         className: "custom-banner__overlay",
         style: {

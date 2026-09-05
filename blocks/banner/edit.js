@@ -3,6 +3,7 @@ import {
   MediaUploadCheck,
   InspectorControls,
   InnerBlocks,
+  useBlockProps,
 } from "@wordpress/block-editor";
 
 import {
@@ -45,6 +46,19 @@ export default function Edit({ attributes, setAttributes }) {
         backgroundImage: `url(${backgroundImageUrl})`,
       }
     : {};
+
+  const blockProps = useBlockProps({
+    className: "custom-banner",
+    style: {
+      ...bannerStyle,
+      "--padding-top-desktop": paddingTopDesktop + "px",
+      "--padding-bottom-desktop": paddingBottomDesktop + "px",
+      "--padding-top-tablet": paddingTopTablet + "px",
+      "--padding-bottom-tablet": paddingBottomTablet + "px",
+      "--padding-top-mobile": paddingTopMobile + "px",
+      "--padding-bottom-mobile": paddingBottomMobile + "px",
+    },
+  });
 
   return (
     <>
@@ -179,18 +193,7 @@ export default function Edit({ attributes, setAttributes }) {
         </PanelBody>
       </InspectorControls>
 
-      <div
-        className="custom-banner"
-        style={{
-          ...bannerStyle,
-          "--padding-top-desktop": paddingTopDesktop + "px",
-          "--padding-bottom-desktop": paddingBottomDesktop + "px",
-          "--padding-top-tablet": paddingTopTablet + "px",
-          "--padding-bottom-tablet": paddingBottomTablet + "px",
-          "--padding-top-mobile": paddingTopMobile + "px",
-          "--padding-bottom-mobile": paddingBottomMobile + "px",
-        }}
-      >
+      <div {...blockProps}>
         <div
           className="custom-banner__overlay"
           style={{
